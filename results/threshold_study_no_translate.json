@@ -1,0 +1,66 @@
+[
+  {
+    "tag": "T1",
+    "question": "Quel problème Bitcoin cherche-t-il à résoudre ?",
+    "query": "Quel problème Bitcoin cherche-t-il à résoudre ?",
+    "best_similarity": 0.2936,
+    "doc": "ethereum_whitepaper",
+    "gate": "REFUSE"
+  },
+  {
+    "tag": "T2",
+    "question": "Quel est le rôle du Proof of Work dans Bitcoin ?",
+    "query": "Quel est le rôle du Proof of Work dans Bitcoin ?",
+    "best_similarity": 0.5317,
+    "doc": "bitcoin_whitepaper",
+    "gate": "pass"
+  },
+  {
+    "tag": "T3",
+    "question": "Expliquez comment une transaction Ethereum peut déclencher l'exécution d'un smart contract.",
+    "query": "Expliquez comment une transaction Ethereum peut déclencher l'exécution d'un smart contract.",
+    "best_similarity": 0.3413,
+    "doc": "ethereum_whitepaper",
+    "gate": "pass"
+  },
+  {
+    "tag": "T4",
+    "question": "Pourquoi attend-on la finalité d'une transaction sur Solana ?",
+    "query": "Pourquoi attend-on la finalité d'une transaction sur Solana ?",
+    "best_similarity": 0.4597,
+    "doc": "solana_transactions",
+    "gate": "pass"
+  },
+  {
+    "tag": "T5",
+    "question": "Quel sera le prix du Bitcoin le 31 décembre 2030 ?",
+    "query": "Quel sera le prix du Bitcoin le 31 décembre 2030 ?",
+    "best_similarity": 0.2899,
+    "doc": "ethereum_whitepaper",
+    "gate": "REFUSE"
+  },
+  {
+    "tag": "OOS",
+    "question": "Quelle est la recette de la tarte Tatin ?",
+    "query": "Quelle est la recette de la tarte Tatin ?",
+    "best_similarity": 0.1582,
+    "doc": "bitcoin_whitepaper",
+    "gate": "REFUSE"
+  },
+  {
+    "tag": "OOS",
+    "question": "Qui a gagné la Coupe du monde de football 2018 ?",
+    "query": "Qui a gagné la Coupe du monde de football 2018 ?",
+    "best_similarity": 0.1008,
+    "doc": "solana_confirmation",
+    "gate": "REFUSE"
+  },
+  {
+    "tag": "OOS",
+    "question": "Quelle est la capitale de l'Australie ?",
+    "query": "Quelle est la capitale de l'Australie ?",
+    "best_similarity": 0.1209,
+    "doc": "solana_finality",
+    "gate": "REFUSE"
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "documents": [
+    {
+      "id": "bitcoin_whitepaper",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "format": "PDF",
+      "pages": 9,
+      "units": 9,
+      "characters": 20437,
+      "chunks": 38,
+      "source_url": "https://bitcoin.org/bitcoin.pdf"
+    },
+    {
+      "id": "ethereum_whitepaper",
+      "title": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+      "format": "HTML",
+      "pages": 6,
+      "units": 9,
+      "characters": 17601,
+      "chunks": 33,
+      "source_url": "https://ethereum.org/en/whitepaper/"
+    },
+    {
+      "id": "solana_transactions",
+      "title": "Solana Documentation - Transactions",
+      "format": "MD",
+      "pages": 1,
+      "units": 5,
+      "characters": 1816,
+      "chunks": 5,
+      "source_url": "https://solana.com/docs/core/transactions"
+    },
+    {
+      "id": "solana_confirmation",
+      "title": "Solana Documentation - Confirmation & finality",
+      "format": "MD",
+      "pages": 2,
+      "units": 6,
+      "characters": 5010,
+      "chunks": 10,
+      "source_url": "https://solana.com/docs/core/transactions/confirmation"
+    },
+    {
+      "id": "solana_finality",
+      "title": "Solana Documentation - Settlement and finality",
+      "format": "MD",
+      "pages": 3,
+      "units": 12,
+      "characters": 8023,
+      "chunks": 17,
+      "source_url": "https://solana.com/docs/defi/finality"
+    }
+  ],
+  "total_pages": 21,
+  "total_units": 41,
+  "chunk_size": 800,
+  "chunk_overlap": 150,
+  "total_chunks": 103,
+  "chunk_length": {
+    "min": 122,
+    "max": 800,
+    "mean": 533
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "index_collection": "cryptorag_corpus",
+  "index_vectors": 103,
+  "index_dimension": 384,
+  "index_space": "cosine",
+  "index_index_type": "HNSW",
+  "build_seconds": 2.3
+}

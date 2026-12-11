@@ -1,0 +1,5 @@
+# Optional tools used to produce the deliverables (not needed to run the app)
+-r requirements.txt
+playwright==1.66.0    # scripts/take_screenshots.py (uses the installed Microsoft Edge)
+python-docx==1.2.0    # filling the answer sheet (scripts/fill_fiche.py)
+pywin32               # DOCX -> PDF export through Microsoft Word (Windows only)

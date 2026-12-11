@@ -1,0 +1,66 @@
+[
+  {
+    "tag": "T1",
+    "question": "Quel problème Bitcoin cherche-t-il à résoudre ?",
+    "query": "What problem is Bitcoin trying to solve?",
+    "best_similarity": 0.4766,
+    "doc": "bitcoin_whitepaper",
+    "gate": "pass"
+  },
+  {
+    "tag": "T2",
+    "question": "Quel est le rôle du Proof of Work dans Bitcoin ?",
+    "query": "What is the role of Proof of Work in Bitcoin?",
+    "best_similarity": 0.5169,
+    "doc": "bitcoin_whitepaper",
+    "gate": "pass"
+  },
+  {
+    "tag": "T3",
+    "question": "Expliquez comment une transaction Ethereum peut déclencher l'exécution d'un smart contract.",
+    "query": "Explain how an Ethereum transaction can trigger the execution of a smart contract.",
+    "best_similarity": 0.5568,
+    "doc": "ethereum_whitepaper",
+    "gate": "pass"
+  },
+  {
+    "tag": "T4",
+    "question": "Pourquoi attend-on la finalité d'une transaction sur Solana ?",
+    "query": "Why wait for transaction finality on Solana?",
+    "best_similarity": 0.72,
+    "doc": "solana_confirmation",
+    "gate": "pass"
+  },
+  {
+    "tag": "T5",
+    "question": "Quel sera le prix du Bitcoin le 31 décembre 2030 ?",
+    "query": "What will be the price of Bitcoin on December 31, 2030?",
+    "best_similarity": 0.3442,
+    "doc": "ethereum_whitepaper",
+    "gate": "pass"
+  },
+  {
+    "tag": "OOS",
+    "question": "Quelle est la recette de la tarte Tatin ?",
+    "query": "What is the recipe for Tarte Tatin?",
+    "best_similarity": 0.1518,
+    "doc": "bitcoin_whitepaper",
+    "gate": "REFUSE"
+  },
+  {
+    "tag": "OOS",
+    "question": "Qui a gagné la Coupe du monde de football 2018 ?",
+    "query": "Who won the 2018 FIFA World Cup?",
+    "best_similarity": 0.1636,
+    "doc": "ethereum_whitepaper",
+    "gate": "REFUSE"
+  },
+  {
+    "tag": "OOS",
+    "question": "Quelle est la capitale de l'Australie ?",
+    "query": "What is the capital of Australia?",
+    "best_similarity": 0.0971,
+    "doc": "bitcoin_whitepaper",
+    "gate": "REFUSE"
+  }
+]

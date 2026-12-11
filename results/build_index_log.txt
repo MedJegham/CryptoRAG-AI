@@ -1,0 +1,41 @@
+============================================================================== 
+STEP 1-2  LOADING + PARSING & PREPROCESSING
+==============================================================================
+- Bitcoin: A Peer-to-Peer Electronic Cash System               [PDF] 9 p.  units=9   chars=20,437
+- Ethereum Whitepaper - A Next-Generation Smart Contract and D [HTML] 6 p.  units=9   chars=17,601
+- Solana Documentation - Transactions                          [MD] 1 p.  units=5   chars=1,816
+- Solana Documentation - Confirmation & finality               [MD] 2 p.  units=6   chars=5,010
+- Solana Documentation - Settlement and finality               [MD] 3 p.  units=12  chars=8,023
+Total units (pages / sections) kept: 41
+
+Sample of cleaned text (Bitcoin whitepaper, page 1):
+Bitcoin: A Peer-to-Peer Electronic Cash System
+
+Abstract. A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution. Digital signatures provide part of the solution, but the main benefits are lost if a trusted third party is still required to prevent double-spending. We propose a solution to the double-spending problem using a peer-to-peer network. The network timestamps transactions by hashing them into an ongoing chain of hash-based proof-of-work, forming a record that cannot be cha ...
+============================================================================== 
+STEP 3  CHUNKING & METADATA
+==============================================================================
+chunk_size=800 chunk_overlap=150 (characters)
+Total chunks: 103  | per document: {'bitcoin_whitepaper': 38, 'ethereum_whitepaper': 33, 'solana_transactions': 5, 'solana_confirmation': 10, 'solana_finality': 17}
+Chunk length: min=122 max=800 mean=533
+
+[bitcoin_whitepaper_0000] Bitcoin: A Peer-to-Peer Electronic Cash System — p. 1
+metadata: {'source': 'https://bitcoin.org/bitcoin.pdf', 'document': 'Bitcoin: A Peer-to-Peer Electronic Cash System', 'doc_id': 'bitcoin_whitepaper', 'format': 'PDF', 'page': 1, 'section': '', 'chunk_id': 'bitcoin_whitepaper_0000', 'chunk_index': 0}
+text: Bitcoin: A Peer-to-Peer Electronic Cash System  Abstract. A purely peer-to-peer version of electronic cash would allow online payments to be sent directly from one party to another without going through a financial institution. Digital signatures provide part of the solution, but the main benefits a ...
+
+[ethereum_whitepaper_0013] Ethereum Whitepaper - A Next-Generation Smart Cont — section « Ethereum > Messages »
+metadata: {'source': 'https://ethereum.org/en/whitepaper/', 'document': 'Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform', 'doc_id': 'ethereum_whitepaper', 'format': 'HTML', 'page': 0, 'section': 'Ethereum > Messages', 'chunk_id': 'ethereum_whitepaper_0013', 'chunk_index': 13}
+text: Note that the gas allowance assigned by a transaction or contract applies to the total gas consumed by that transaction and all sub-executions. For example, if an external actor A sends a transaction to B with 1000 gas, and B consumes 600 gas before sending a message to C, and the internal execution ...
+============================================================================== 
+STEP 4  EMBEDDINGS
+==============================================================================
+Model: sentence-transformers/all-MiniLM-L6-v2
+Embeddings matrix shape: (103, 384)  (model dimension = 384)
+Embedded text of chunk 0 (contextual header + text): Bitcoin: A Peer-to-Peer Electronic Cash System | page 1 | Bitcoin: A Peer-to-Peer Electronic Cash System |  | Abstract. A pure ...
+Example vector (first 8 values of chunk 0): [-0.1228, 0.0662, 0.0142, -0.0709, -0.0218, -0.076, 0.036, 0.0177]
+============================================================================== 
+STEP 5  INDEXING & STORAGE (ChromaDB)
+==============================================================================
+Collection 'cryptorag_corpus' in chroma_db/ : 103 vectors of dimension 384 (space=cosine, index=HNSW - ChromaDB)
+
+Done in 2.3 s. Stats saved to results/pipeline_stats.json

@@ -1,0 +1,12 @@
+# CryptoRAG AI - runtime dependencies (tested with Python 3.11.9 on Windows 10)
+streamlit==1.68.0                 # user interface
+pymupdf==2.2                      # PDF text extraction with page numbers
+beautifulsoup4==4.15.0            # HTML parsing
+langchain-text-splitters==1.2.0   # RecursiveCharacterTextSplitter
+sentence-transformers==6.3.0      # all-MiniLM-L6-v2 embeddings (installs torch)
+chromadb==1.5.9                   # persistent vector store
+groq==1.7.0                       # LLM API client
+python-dotenv==1.2.4              # .env configuration
+pandas==3.1.2                     # tables in the interface
+numpy==2.4.6
+pytest==9.2.0                     # unit tests

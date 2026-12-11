@@ -1,0 +1,89 @@
+{
+  "project": "CryptoRAG AI",
+  "total_pages": 21,
+  "documents": [
+    {
+      "id": "bitcoin_whitepaper",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "author": "Satoshi Nakamoto (2008)",
+      "file": "bitcoin.pdf",
+      "format": "PDF",
+      "source_url": "https://bitcoin.org/bitcoin.pdf",
+      "download_url": "https://bitcoin.org/bitcoin.pdf",
+      "description": "Original Bitcoin whitepaper: double-spending problem, transactions, timestamp server, proof-of-work, network, incentives, SPV, privacy.",
+      "retrieved_at": "2026-12-11",
+      "pages": 9,
+      "pages_note": "real PDF pages",
+      "extracted_characters": 20437,
+      "size_bytes": 184292
+    },
+    {
+      "id": "ethereum_whitepaper",
+      "title": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+      "author": "Vitalik Buterin (2014), ethereum.org",
+      "file": "ethereum_whitepaper.html",
+      "format": "HTML",
+      "source_url": "https://ethereum.org/en/whitepaper/",
+      "download_url": "https://ethereum.org/en/whitepaper/",
+      "sections": [
+        "A Next-Generation Smart Contract and Decentralized Application Platform",
+        "Ethereum",
+        "Conclusion"
+      ],
+      "description": "Ethereum whitepaper (ethereum.org). Indexed sections: introduction, 'Ethereum' (accounts, messages and transactions, state transition function, code execution, blockchain and mining) and conclusion.",
+      "retrieved_at": "2026-12-11",
+      "pages": 6,
+      "pages_note": "page equivalent (3000 characters of cleaned text per page)",
+      "extracted_characters": 17601,
+      "size_bytes": 636886
+    },
+    {
+      "id": "solana_transactions",
+      "title": "Solana Documentation - Transactions",
+      "author": "Solana Foundation, solana.com/docs",
+      "file": "solana_transactions.md",
+      "format": "MD",
+      "source_url": "https://solana.com/docs/core/transactions",
+      "download_url": "https://raw.githubusercontent.com/solana-foundation/solana-com/main/apps/docs/content/docs/en/core/transactions/index.mdx",
+      "description": "Solana transactions: instructions, signatures, atomic execution, size limit, recent blockhash and expiry, limits.",
+      "retrieved_at": "2026-12-11",
+      "pages": 1,
+      "pages_note": "page equivalent (3000 characters of cleaned text per page)",
+      "extracted_characters": 1816,
+      "size_bytes": 8390,
+      "retrieval_note": "solana.com returned HTTP 429 to automated requests; the page source was downloaded from the official solana-foundation/solana-com GitHub repository (download_url) and shared snippets were inlined."
+    },
+    {
+      "id": "solana_confirmation",
+      "title": "Solana Documentation - Confirmation & finality",
+      "author": "Solana Foundation, solana.com/docs",
+      "file": "solana_confirmation.md",
+      "format": "MD",
+      "source_url": "https://solana.com/docs/core/transactions/confirmation",
+      "download_url": "https://raw.githubusercontent.com/solana-foundation/solana-com/main/apps/docs/content/docs/en/core/transactions/confirmation.mdx",
+      "description": "Commitment levels (processed, confirmed, finalized), which level to wait for, checking a payment, transaction expiry.",
+      "retrieved_at": "2026-12-11",
+      "pages": 2,
+      "pages_note": "page equivalent (3000 characters of cleaned text per page)",
+      "extracted_characters": 5010,
+      "size_bytes": 10273,
+      "retrieval_note": "solana.com returned HTTP 429 to automated requests; the page source was downloaded from the official solana-foundation/solana-com GitHub repository (download_url) and shared snippets were inlined."
+    },
+    {
+      "id": "solana_finality",
+      "title": "Solana Documentation - Settlement and finality",
+      "author": "Solana Foundation, solana.com/docs",
+      "file": "solana_finality.md",
+      "format": "MD",
+      "source_url": "https://solana.com/docs/defi/finality",
+      "download_url": "https://raw.githubusercontent.com/solana-foundation/solana-com/main/apps/docs/content/docs/en/defi/finality.mdx",
+      "description": "Settlement vs finality, the three commitment levels, how a block becomes final (Alpenglow certificates, stake thresholds), validity window, protocol vs legal finality.",
+      "retrieved_at": "2026-12-11",
+      "pages": 3,
+      "pages_note": "page equivalent (3000 characters of cleaned text per page)",
+      "extracted_characters": 8023,
+      "size_bytes": 10187,
+      "retrieval_note": "solana.com returned HTTP 429 to automated requests; the page source was downloaded from the official solana-foundation/solana-com GitHub repository (download_url) and shared snippets were inlined."
+    }
+  ]
+}

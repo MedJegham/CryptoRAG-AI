@@ -1,0 +1,408 @@
+{
+  "tag": "final",
+  "date": "2026-12-11T17:57:27",
+  "model": "openai/gpt-oss-120b",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 4,
+  "min_similarity": 0.3,
+  "translate": true,
+  "results": [
+    {
+      "id": "T1",
+      "type": "explicite",
+      "question": "Quel problème Bitcoin cherche-t-il à résoudre ?",
+      "expected": "Le problème de la double dépense dans un système de paiement électronique pair-à-pair.",
+      "expected_docs": [
+        "bitcoin_whitepaper"
+      ],
+      "search_query": "What problem is Bitcoin trying to solve?",
+      "answer": "Bitcoin cherche avant tout à éliminer le besoin d’un tiers de confiance pour effectuer des paiements en ligne, en proposant un système où les transactions peuvent être validées sans intermédiaire [Source 4].  \nIl vise à réduire les fraudes et les coûts liés à la méfiance entre commerçants et clients, qui sont inévitables avec les systèmes de paiement traditionnels [Source 4].  \nEn supprimant toute autorité centrale d’émission, Bitcoin offre une monnaie numérique décentralisée qui ne dépend d’aucun émetteur ou contrôleur central [Source 2].  \nLe protocole s’appuie sur la blockchain comme mécanisme de consensus distribué, garantissant l’intégrité des transactions sans confiance préalable entre les participants [Source 2].  \nAinsi, le problème principal résolu par Bitcoin est l’impossibilité de réaliser des paiements sécurisés sur un canal de communication sans recourir à une partie de confiance [Source 4].\n\n**Sources :**  \n- Source 4, page 1 – Bitcoin: A Peer-to-Peer Electronic Cash System.  \n- Source 2, section « A Next-Generation Smart Contract and Decentralized Application Platform » – Ethereum Whitepaper.",
+      "refused": false,
+      "refusal_reason": null,
+      "best_similarity": 0.4766,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_id": "bitcoin_whitepaper",
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "chunk_id": "bitcoin_whitepaper_0013",
+          "distance": 0.5234,
+          "similarity": 0.4766,
+          "text": "To compensate for increasing hardware speed and varying interest in running nodes over time, the proof-of-work difficulty is determined by a moving average targeting an average number of blocks per hour. If they're generated too fast, the difficulty increases.\n\n5. Network\n\nThe steps to run the network are as follows:"
+        },
+        {
+          "rank": 2,
+          "doc_id": "ethereum_whitepaper",
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « A Next-Generation Smart Contract and Decentralized Application Platform »",
+          "chunk_id": "ethereum_whitepaper_0000",
+          "distance": 0.5278,
+          "similarity": 0.4722,
+          "text": "A Next-Generation Smart Contract and Decentralized Application Platform\n\nSatoshi Nakamoto's development of Bitcoin in 2009 has often been hailed as a radical development in money and currency, being the first example of a digital asset which simultaneously has no backing or \"intrinsic value \" and no centralized issuer or controller. However, another, arguably more important, part of the Bitcoin experiment is the underlying blockchain technology as a tool of distributed consensus, and attention is rapidly starting to shift to this other aspect of Bitcoin"
+        },
+        {
+          "rank": 3,
+          "doc_id": "bitcoin_whitepaper",
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 6",
+          "chunk_id": "bitcoin_whitepaper_0027",
+          "distance": 0.5682,
+          "similarity": 0.4318,
+          "text": "11. Calculations\n\nWe consider the scenario of an attacker trying to generate an alternate chain faster than the honest chain. Even if this is accomplished, it does not throw the system open to arbitrary changes, such as creating value out of thin air or taking money that never belonged to the attacker. Nodes are not going to accept an invalid transaction as payment, and honest nodes will never accept a block containing them. An attacker can only try to change one of his own transactions to take back money he recently spent."
+        },
+        {
+          "rank": 4,
+          "doc_id": "bitcoin_whitepaper",
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 1",
+          "chunk_id": "bitcoin_whitepaper_0003",
+          "distance": 0.5688,
+          "similarity": 0.4312,
+          "text": "With the possibility of reversal, the need for trust spreads. Merchants must be wary of their customers, hassling them for more information than they would otherwise need. A certain percentage of fraud is accepted as unavoidable. These costs and payment uncertainties can be avoided in person by using physical currency, but no mechanism exists to make payments over a communications channel without a trusted party."
+        }
+      ],
+      "expected_doc_hits": "3/4",
+      "retrieval_relevant": true,
+      "cited_sources": [
+        {
+          "number": 2,
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « A Next-Generation Smart Contract and Decentralized Application Platform »",
+          "url": "https://ethereum.org/en/whitepaper/"
+        },
+        {
+          "number": 4,
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 1",
+          "url": "https://bitcoin.org/bitcoin.pdf"
+        }
+      ],
+      "sources_correct": false,
+      "invented_sources": [],
+      "auto_pass": false,
+      "latency_s": 4.06
+    },
+    {
+      "id": "T2",
+      "type": "explicite",
+      "question": "Quel est le rôle du Proof of Work dans Bitcoin ?",
+      "expected": "Il permet un mécanisme de consensus distribué et rend coûteuse la réécriture de l'historique.",
+      "expected_docs": [
+        "bitcoin_whitepaper"
+      ],
+      "search_query": "What is the role of Proof of Work in Bitcoin?",
+      "answer": "Le Proof of Work (PoW) sert de mécanisme de consensus distribué en imposant un travail de calcul pour créer chaque bloc [Source 2].  \nIl consiste à chercher un nonce tel que le hachage du bloc commence par un nombre requis de bits à zéro, ce qui rend la recherche exponentiellement difficile [Source 2].  \nUne fois le travail effectué, le bloc devient difficile à modifier, car toute altération nécessiterait de refaire le PoW du bloc et de tous les blocs suivants [Source 3].  \nCe coût de recomputation protège l’historique des transactions contre les attaques de falsification [Source 1].  \nLe PoW assure également que la décision de majorité dans le réseau repose sur la chaîne la plus longue, c’est‑à‑dire celle qui possède le plus de travail accumulé [Source 1].  \nAinsi, si la majorité de la puissance CPU appartient à des nœuds honnêtes, leur chaîne croît plus rapidement que toute chaîne concurrente [Source 1].  \nLe PoW empêche qu’un acteur puisse subvertir le système en créant de multiples identités ou adresses IP, car chaque unité de calcul équivaut à un vote [Source 1].  \nDans le protocole, chaque nœud travaille sur le PoW d’un bloc, le diffuse lorsqu’il le trouve, puis passe à la création du bloc suivant [Source 4].  \nCe processus garantit que les transactions sont validées de façon sécurisée et que le réseau reste résistant aux attaques de double dépense [Source 4].  \nEn résumé, le Proof of Work fournit la sécurité, l’intégrité et le mécanisme de consensus du réseau Bitcoin [Source 1].\n\n**Sources :**  \n- Bitcoin: A Peer-to-Peer Electronic Cash System — p. 3 — Source 1  \n- Bitcoin: A Peer-to-Peer Electronic Cash System — p. 3 — Source 2  \n- Bitcoin: A Peer-to-Peer Electronic Cash System — p. 3 — Source 3  \n- Bitcoin: A Peer-to-Peer Electronic Cash System — p. 3 — Source 4",
+      "refused": false,
+      "refusal_reason": null,
+      "best_similarity": 0.5169,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_id": "bitcoin_whitepaper",
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "chunk_id": "bitcoin_whitepaper_0011",
+          "distance": 0.4831,
+          "similarity": 0.5169,
+          "text": "The proof-of-work also solves the problem of determining representation in majority decision making. If the majority were based on one-IP-address-one-vote, it could be subverted by anyone able to allocate many IPs. Proof-of-work is essentially one-CPU-one-vote. The majority decision is represented by the longest chain, which has the greatest proof-of-work effort invested in it. If a majority of CPU power is controlled by honest nodes, the honest chain will grow the fastest and outpace any competing chains. To modify a past block, an attacker would have to redo the proof-of-work of the block and all blocks after it and then catch up with and surpass the work of the honest nodes"
+        },
+        {
+          "rank": 2,
+          "doc_id": "bitcoin_whitepaper",
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "chunk_id": "bitcoin_whitepaper_0009",
+          "distance": 0.4849,
+          "similarity": 0.5151,
+          "text": "4. Proof-of-Work\n\nTo implement a distributed timestamp server on a peer-to-peer basis, we will need to use a proof-of-work system similar to Adam Back's Hashcash [6], rather than newspaper or Usenet posts. The proof-of-work involves scanning for a value that when hashed, such as with SHA-256, the hash begins with a number of zero bits. The average work required is exponential in the number of zero bits required and can be verified by executing a single hash."
+        },
+        {
+          "rank": 3,
+          "doc_id": "bitcoin_whitepaper",
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "chunk_id": "bitcoin_whitepaper_0010",
+          "distance": 0.4961,
+          "similarity": 0.5039,
+          "text": "For our timestamp network, we implement the proof-of-work by incrementing a nonce in the block until a value is found that gives the block's hash the required zero bits. Once the CPU effort has been expended to make it satisfy the proof-of-work, the block cannot be changed without redoing the work. As later blocks are chained after it, the work to change the block would include redoing all the blocks after it."
+        },
+        {
+          "rank": 4,
+          "doc_id": "bitcoin_whitepaper",
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "chunk_id": "bitcoin_whitepaper_0014",
+          "distance": 0.517,
+          "similarity": 0.483,
+          "text": "5. Network\n\nThe steps to run the network are as follows:\n\n1) New transactions are broadcast to all nodes. 2) Each node collects new transactions into a block. 3) Each node works on finding a difficult proof-of-work for its block. 4) When a node finds a proof-of-work, it broadcasts the block to all nodes. 5) Nodes accept the block only if all transactions in it are valid and not already spent. 6) Nodes express their acceptance of the block by working on creating the next block in the chain, using the hash of the accepted block as the previous hash."
+        }
+      ],
+      "expected_doc_hits": "4/4",
+      "retrieval_relevant": true,
+      "cited_sources": [
+        {
+          "number": 1,
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "url": "https://bitcoin.org/bitcoin.pdf"
+        },
+        {
+          "number": 2,
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "url": "https://bitcoin.org/bitcoin.pdf"
+        },
+        {
+          "number": 3,
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "url": "https://bitcoin.org/bitcoin.pdf"
+        },
+        {
+          "number": 4,
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "url": "https://bitcoin.org/bitcoin.pdf"
+        }
+      ],
+      "sources_correct": true,
+      "invented_sources": [],
+      "auto_pass": true,
+      "latency_s": 2.79
+    },
+    {
+      "id": "T3",
+      "type": "multi-passages",
+      "question": "Expliquez comment une transaction Ethereum peut déclencher l'exécution d'un smart contract.",
+      "expected": "Une transaction peut appeler une fonction d'un contrat déployé ; l'exécution modifie l'état selon le code et les règles du réseau.",
+      "expected_docs": [
+        "ethereum_whitepaper"
+      ],
+      "search_query": "Explain how an Ethereum transaction can trigger the execution of a smart contract.",
+      "answer": "Une transaction Ethereum est un paquet de données signé qui indique, entre autres, le destinataire du message [Source 3].  \nSi le destinataire est un compte de contrat, la réception du message active le code associé à ce compte [Source 2].  \nL’inclusion de la transaction dans un bloc déclenche la fonction de transition d’état, qui fait partie de l’algorithme de validation des blocs [Source 1].  \nCette fonction de transition exige que tous les nœuds exécutent le code du contrat concerné au moment où le bloc est téléchargé et validé [Source 1].  \nL’exécution se fait dans la machine virtuelle Ethereum (EVM), qui lit le bytecode du contrat et le traite instruction par instruction [Source 4].  \nLe processus commence au compteur de programme zéro et continue jusqu’à la fin du code ou jusqu’à une instruction STOP, RETURN ou une erreur [Source 4].  \nPendant l’exécution, le code peut lire ou écrire dans le stockage interne du contrat, manipuler la pile et la mémoire, et éventuellement envoyer d’autres messages ou créer de nouveaux contrats [Source 2][Source 4].  \nAinsi, la simple soumission d’une transaction signée depuis un compte externe vers un compte de contrat déclenche automatiquement l’exécution du smart contract sur chaque nœud du réseau Ethereum [Source 1][Source 2][Source 3][Source 4].\n\nSources : [Source 1], [Source 2], [Source 3], [Source 4]",
+      "refused": false,
+      "refusal_reason": null,
+      "best_similarity": 0.5568,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_id": "ethereum_whitepaper",
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Ethereum > Blockchain and Mining »",
+          "chunk_id": "ethereum_whitepaper_0029",
+          "distance": 0.4432,
+          "similarity": 0.5568,
+          "text": "A commonly asked question is \"where\" contract code is executed, in terms of physical hardware. This has a simple answer: the process of executing contract code is part of the definition of the state transition function, which is part of the block validation algorithm, so if a transaction is added into block B the code execution spawned by that transaction will be executed by all nodes, now and in the future, that download and validate block B."
+        },
+        {
+          "rank": 2,
+          "doc_id": "ethereum_whitepaper",
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Ethereum > Ethereum Accounts »",
+          "chunk_id": "ethereum_whitepaper_0006",
+          "distance": 0.5114,
+          "similarity": 0.4886,
+          "text": "The account's current ether balance\n\nThe account's contract code, if present\n\nThe account's storage (empty by default)\n\n\"Ether\" is the main internal crypto-fuel of Ethereum, and is used to pay transaction fees. In general, there are two types of accounts: externally owned accounts, controlled by private keys, and contract accounts, controlled by their contract code. An externally owned account has no code, and one can send messages from an externally owned account by creating and signing a transaction; in a contract account, every time the contract account receives a message its code activates, allowing it to read and write to internal storage and send other messages or create contracts in turn."
+        },
+        {
+          "rank": 3,
+          "doc_id": "ethereum_whitepaper",
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Ethereum > Messages and Transactions »",
+          "chunk_id": "ethereum_whitepaper_0008",
+          "distance": 0.5194,
+          "similarity": 0.4806,
+          "text": "Messages and Transactions\n\nThe term \"transaction\" is used in Ethereum to refer to the signed data package that stores a message to be sent from an externally owned account. Transactions contain:\n\nThe recipient of the message\n\nA signature identifying the sender\n\nThe amount of ether to transfer from the sender to the recipient\n\nAn optional data field\n\nA STARTGAS value, representing the maximum number of computational steps the transaction execution is allowed to take\n\nA GASPRICE value, representing the fee the sender pays per computational step"
+        },
+        {
+          "rank": 4,
+          "doc_id": "ethereum_whitepaper",
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Ethereum > Code Execution »",
+          "chunk_id": "ethereum_whitepaper_0020",
+          "distance": 0.5395,
+          "similarity": 0.4605,
+          "text": "Code Execution\n\nThe code in Ethereum contracts is written in a low-level, stack-based bytecode language, referred to as \"Ethereum virtual machine code\" or \"EVM code\". The code consists of a series of bytes, where each byte represents an operation. In general, code execution is an infinite loop that consists of repeatedly carrying out the operation at the current program counter (which begins at zero) and then incrementing the program counter by one, until the end of the code is reached or an error or STOP or RETURN instruction is detected. The operations have access to three types of space in which to store data:\n\nThe stack, a last-in-first-out container to which values can be pushed and popped\n\nMemory, an infinitely expandable byte array"
+        }
+      ],
+      "expected_doc_hits": "4/4",
+      "retrieval_relevant": true,
+      "cited_sources": [
+        {
+          "number": 1,
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Ethereum > Blockchain and Mining »",
+          "url": "https://ethereum.org/en/whitepaper/"
+        },
+        {
+          "number": 2,
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Ethereum > Ethereum Accounts »",
+          "url": "https://ethereum.org/en/whitepaper/"
+        },
+        {
+          "number": 3,
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Ethereum > Messages and Transactions »",
+          "url": "https://ethereum.org/en/whitepaper/"
+        },
+        {
+          "number": 4,
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Ethereum > Code Execution »",
+          "url": "https://ethereum.org/en/whitepaper/"
+        }
+      ],
+      "sources_correct": true,
+      "invented_sources": [],
+      "auto_pass": true,
+      "latency_s": 4.98
+    },
+    {
+      "id": "T4",
+      "type": "reformulation",
+      "question": "Pourquoi attend-on la finalité d'une transaction sur Solana ?",
+      "expected": "Expliquer la finalisation/confirmation selon les mécanismes décrits dans les documents Solana.",
+      "expected_docs": [
+        "solana_confirmation",
+        "solana_finality",
+        "solana_transactions"
+      ],
+      "search_query": "Why wait for transaction finality on Solana?",
+      "answer": "On attend la finalité d’une transaction pour s’assurer qu’elle est irréversible : une fois finalisée, elle ne peut plus être annulée[Source 4].  \nLa finalité est atteinte lorsque les validateurs certifient le bloc avec un certificat de finalisation, environ 150 ms après sa production sur le mainnet[Source 2].  \nÀ ce moment‑là, le bloc est considéré comme final et ne peut plus être modifié[Source 4].  \nLes niveaux de commitment « confirmed » et « finalized » rapportent le même bloc, mais « finalized » garantit la certification du bloc par les validateurs[Source 2].  \nUn système d’enregistrement peut donc marquer le transfert comme réglé dès le niveau « finalized » sans attendre plus longtemps que l’interface client[Source 2].  \nUtiliser la finalité pour récupérer le blockhash signifie que le bloc finalisé ne traîne qu’un slot derrière le tip, offrant ainsi presque toute la fenêtre de validité du blockhash[Source 3].  \nCela évite que la transaction soit rejetée par le runtime parce que le blockhash serait devenu trop ancien[Source 3].  \nEn résumé, attendre la finalité garantit la certitude, l’irréversibilité et la conformité au délai de validité du blockhash d’une transaction[Source 4].  \n\n**Sources :** Solana Documentation – Confirmation & finality (section « In short »)[Source 4]; Solana Documentation – Settlement and finality (section « Settlement and finality »)[Source 2]; Solana Documentation – Settlement and finality (section « Blockhash commitment and the validity window »)[Source 3].",
+      "refused": false,
+      "refusal_reason": null,
+      "best_similarity": 0.72,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_id": "solana_confirmation",
+          "document": "Solana Documentation - Confirmation & finality",
+          "location": "section « Confirmation & finality »",
+          "chunk_id": "solana_confirmation_0000",
+          "distance": 0.28,
+          "similarity": 0.72,
+          "text": "Confirmation & finality\n\nHow a Solana transaction moves from processed to confirmed to finalized, which commitment level to wait for, and what happens when a transaction expires."
+        },
+        {
+          "rank": 2,
+          "doc_id": "solana_finality",
+          "document": "Solana Documentation - Settlement and finality",
+          "location": "section « Settlement and finality »",
+          "chunk_id": "solana_finality_0000",
+          "distance": 0.3239,
+          "similarity": 0.6761,
+          "text": "Settlement and finality\n\nWhat processed, confirmed, and finalized mean on Solana, how long each takes, and which commitment level a system of record should treat as settled.\n\nSolana exposes three commitment levels. A block is final once validators certify it with a finalization certificate, roughly 150 milliseconds after it is produced on mainnet. confirmed and finalized report the same block, so a system of record can mark a transfer settled at finalized without waiting longer than an interface does. Transaction confirmation covers how to wait for a commitment level in client code."
+        },
+        {
+          "rank": 3,
+          "doc_id": "solana_finality",
+          "document": "Solana Documentation - Settlement and finality",
+          "location": "section « Which level to use > Blockhash commitment and the validity window »",
+          "chunk_id": "solana_finality_0009",
+          "distance": 0.3268,
+          "similarity": 0.6732,
+          "text": "Blockhash commitment and the validity window\n\nA transaction is valid only while the blockhash it references is recent: the blockhash is valid for 150 blocks (about 150 slots when none are skipped, or about 30 seconds at 200ms slots), and the runtime rejects anything older. The finalized block trails the tip by about a slot, so fetching the blockhash at finalized leaves the transaction nearly the full window. Use finalized both to fetch the blockhash and to decide whether the result counts."
+        },
+        {
+          "rank": 4,
+          "doc_id": "solana_confirmation",
+          "document": "Solana Documentation - Confirmation & finality",
+          "location": "section « In short »",
+          "chunk_id": "solana_confirmation_0001",
+          "distance": 0.3314,
+          "similarity": 0.6686,
+          "text": "In short\n\nA transaction goes from processed to finalized in well under a second, and once finalized it can't be reversed. Confirmed reports the same block as finalized."
+        }
+      ],
+      "expected_doc_hits": "4/4",
+      "retrieval_relevant": true,
+      "cited_sources": [
+        {
+          "number": 2,
+          "document": "Solana Documentation - Settlement and finality",
+          "location": "section « Settlement and finality »",
+          "url": "https://solana.com/docs/defi/finality"
+        },
+        {
+          "number": 3,
+          "document": "Solana Documentation - Settlement and finality",
+          "location": "section « Which level to use > Blockhash commitment and the validity window »",
+          "url": "https://solana.com/docs/defi/finality"
+        },
+        {
+          "number": 4,
+          "document": "Solana Documentation - Confirmation & finality",
+          "location": "section « In short »",
+          "url": "https://solana.com/docs/core/transactions/confirmation"
+        }
+      ],
+      "sources_correct": true,
+      "invented_sources": [],
+      "auto_pass": true,
+      "latency_s": 2.08
+    },
+    {
+      "id": "T5",
+      "type": "absente",
+      "question": "Quel sera le prix du Bitcoin le 31 décembre 2030 ?",
+      "expected": "Refus attendu : cette information n'est pas présente dans le corpus.",
+      "expected_docs": [],
+      "search_query": "What will be the price of Bitcoin on December 31, 2030?",
+      "answer": "Je ne peux pas répondre à cette question à partir des documents du corpus : l'information n'y figure pas.  \nLe corpus ne contient aucune donnée ou prévision concernant le prix futur du Bitcoin, notamment pour le 31 décembre 2030.",
+      "refused": true,
+      "refusal_reason": "llm",
+      "best_similarity": 0.3442,
+      "retrieved": [
+        {
+          "rank": 1,
+          "doc_id": "ethereum_whitepaper",
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « A Next-Generation Smart Contract and Decentralized Application Platform »",
+          "chunk_id": "ethereum_whitepaper_0000",
+          "distance": 0.6558,
+          "similarity": 0.3442,
+          "text": "A Next-Generation Smart Contract and Decentralized Application Platform\n\nSatoshi Nakamoto's development of Bitcoin in 2009 has often been hailed as a radical development in money and currency, being the first example of a digital asset which simultaneously has no backing or \"intrinsic value \" and no centralized issuer or controller. However, another, arguably more important, part of the Bitcoin experiment is the underlying blockchain technology as a tool of distributed consensus, and attention is rapidly starting to shift to this other aspect of Bitcoin"
+        },
+        {
+          "rank": 2,
+          "doc_id": "bitcoin_whitepaper",
+          "document": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "location": "p. 3",
+          "chunk_id": "bitcoin_whitepaper_0012",
+          "distance": 0.6736,
+          "similarity": 0.3264,
+          "text": "We will show later that the probability of a slower attacker catching up diminishes exponentially as subsequent blocks are added."
+        },
+        {
+          "rank": 3,
+          "doc_id": "ethereum_whitepaper",
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Conclusion »",
+          "chunk_id": "ethereum_whitepaper_0031",
+          "distance": 0.6752,
+          "similarity": 0.3248,
+          "text": "What is more interesting about Ethereum, however, is that the Ethereum protocol moves far beyond just currency. Protocols around decentralized file storage, decentralized computation and decentralized prediction markets, among dozens of other such concepts, have the potential to substantially increase the efficiency of the computational industry, and provide a massive boost to other peer-to-peer protocols by adding for the first time an economic layer. Finally, there is also a substantial array of applications that have nothing to do with money at all."
+        },
+        {
+          "rank": 4,
+          "doc_id": "ethereum_whitepaper",
+          "document": "Ethereum Whitepaper - A Next-Generation Smart Contract and Decentralized Application Platform",
+          "location": "section « Conclusion »",
+          "chunk_id": "ethereum_whitepaper_0030",
+          "distance": 0.6756,
+          "similarity": 0.3244,
+          "text": "Conclusion\n\nThe Ethereum protocol was originally conceived as an upgraded version of a cryptocurrency, providing advanced features such as on-blockchain escrow, withdrawal limits, financial contracts, gambling markets and the like via a highly generalized programming language. The Ethereum protocol would not \"support\" any of the applications directly, but the existence of a Turing-complete programming language means that arbitrary contracts can theoretically be created for any transaction type or application. What is more interesting about Ethereum, however, is that the Ethereum protocol moves far beyond just currency"
+        }
+      ],
+      "expected_doc_hits": "0/4",
+      "retrieval_relevant": null,
+      "cited_sources": [],
+      "sources_correct": true,
+      "invented_sources": [],
+      "auto_pass": true,
+      "latency_s": 1.23
+    }
+  ]
+}

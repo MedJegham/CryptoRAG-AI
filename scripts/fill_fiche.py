@@ -31,7 +31,11 @@ from src.prompts import SYSTEM_PROMPT  # noqa: E402
 
 DRAFT = ROOT / "Fiche_reponse_CryptoRAG_brouillon.docx"
 OUT_DIR = ROOT / "final_outputs"
-OUT_DOCX = OUT_DIR / "Fiche_reponse_CryptoRAG.docx"
+OUT_DOCX = OUT_DIR / "Fiche_reponse_CryptoRAG_Mohamed_Jegham.docx"
+
+# Identification (header table of the sheet)
+MEMBERS = "Mohamed Jegham (monôme)"
+GITHUB_URL = "https://github.com/MedJegham/CryptoRAG-AI"
 SHOTS = ROOT / "screenshots"
 
 STATS = json.loads((ROOT / "results" / "pipeline_stats.json").read_text(encoding="utf-8"))
@@ -136,6 +140,11 @@ def fill(document) -> None:
     n_vectors = STATS["index_vectors"]
     dim = STATS["embedding_dimension"]
     t1, t2, t3, t4, t5 = (RESULTS[f"T{i}"] for i in range(1, 6))
+
+    # ---- Identification ------------------------------------------------------
+    header = document.tables[0].rows[1].cells
+    set_cell(header[1], MEMBERS)
+    set_cell(header[2], GITHUB_URL)
 
     # ---- 1. Corpus ---------------------------------------------------------
     set_text(find_paragraph(document, "Réponse : CryptoRAG AI"),

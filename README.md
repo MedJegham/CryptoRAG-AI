@@ -4,6 +4,9 @@
 
 Mini-projet du module *Prompt Engineering & Agentic IA* — 5ᵉ année Génie Informatique, spécialité Data Science (AU 2026/2027).
 
+**Auteur :** Mohamed Jegham (monôme) — **Enseignante :** Dr Ing Rihab LAAJILI  
+**Fiche-réponse :** [`final_outputs/Fiche_reponse_CryptoRAG_Mohamed_Jegham.pdf`](final_outputs/Fiche_reponse_CryptoRAG_Mohamed_Jegham.pdf)
+
 ![Interface](screenshots/07_interface_complete.png)
 
 ---
@@ -61,7 +64,7 @@ CryptoRAG-AI/
 ├── chroma_db/                 # Index vectoriel persistant (103 vecteurs)
 ├── results/                   # Statistiques, résultats T1–T5, analyse
 ├── screenshots/               # Captures d'écran réelles
-└── final_outputs/             # Livrables de remise (fiche DOCX + PDF)
+└── final_outputs/             # Livrables de remise (fiche DOCX + PDF, captures, évaluation)
 ```
 
 ## 4. Pipeline RAG
@@ -137,7 +140,7 @@ Prérequis : Python 3.11 (testé avec 3.11.9 sous Windows 10), une clé API Groq
 (https://console.groq.com/keys).
 
 ```bash
-git clone https://github.com/<votre-compte>/CryptoRAG-AI.git
+git clone https://github.com/MedJegham/CryptoRAG-AI.git
 cd CryptoRAG-AI
 python -m venv .venv
 # Windows : .venv\Scripts\activate      Linux/macOS : source .venv/bin/activate
